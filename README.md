@@ -1,77 +1,78 @@
-<br clear="both">
-
-<h1 align="center">Hi, I'm Harshit👋</h1>
-
-###
-
-<br clear="both">
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hasa001&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=true" height="200" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Hasa001&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=github_dark&hide_border=true" height="200" alt="languages graph"  />
+  <h1>Hi, I'm Harshit Saini 👋</h1>
+  <p><strong>Full-Stack &amp; AI Developer</strong> • Building scalable backends, modern web apps, and automated Python workflows</p>
+  <p>
+    <a href="https://www.linkedin.com/in/harshit-saini-001bb3202">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://www.instagram.com/harshit_saini001">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+    <!-- Replace with your real email -->
+    <a href="mailto:your-email@example.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 </div>
 
-###
+---
 
-<br clear="both">
+### About Me
+- 🔭 Focused on building reliable backend APIs, data-driven web applications, and AI-powered tooling.
+- 🛠️ Comfortable across **Python**, **JavaScript/React**, **Node.js**, and **MongoDB**.
+- 💬 Ask me about full-stack architecture, automation, or web scraping pipelines.
 
-<div align="center">
-  <img height="200" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExejJsMDUzcThrNmZwMHJzNmQzMHFndHdpbzM3ZDJrZnh4cXNicGFhaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/SHjOSDkKZ18qOHA5B5/giphy.gif"  />
-</div>
+---
 
-###
+### Featured Projects
+*(Replace the placeholders below with your top 3–4 pinned repositories)*
 
-<br clear="both">
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[Project Name 1](https://github.com/Hasa001/repo-1)** | 1-sentence description of what it does and the problem it solves. | Python, FastAPI, MongoDB |
+| **[Project Name 2](https://github.com/Hasa001/repo-2)** | 1-sentence description highlighting a key feature or scale. | React, Node.js, Appwrite |
+| **[Project Name 3](https://github.com/Hasa001/repo-3)** | 1-sentence description of an automation, scraper, or notebook project. | Python, Jupyter |
 
-<h4 align="center">SKILLS</h4>
+---
 
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="42" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="42" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="42" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="42" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/appwrite/appwrite-original.svg" height="42" alt="appwrite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="42" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="42" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="42" alt="jupyter logo"  />
-</div>
-
-###
-
-<h4 align="center">CONTACT</h4>
-
-###
+### Tech Stack
 
 <div align="center">
-  <a href="https://www.instagram.com/harshit_saini001?igsh=cTc0aGljY2xkMm0z" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="37" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/harshit-saini-001bb3202?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="37" alt="linkedin logo"  />
-  </a>
+  <img src="https://img.shields.io/badge/Languages-Python_|_JavaScript_|_Java-181717?style=flat-square" alt="Languages" />
+</div>
+<div align="center">
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/python/python-original.svg" height="38" alt="Python" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="38" alt="JavaScript" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/java/java-original.svg" height="38" alt="Java" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/react/react-original.svg" height="38" alt="React" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="38" alt="Node.js" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="38" alt="MongoDB" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/appwrite/appwrite-original.svg" height="38" alt="Appwrite" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/html5/html5-original.svg" height="38" alt="HTML5" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/css3/css3-original.svg" height="38" alt="CSS3" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="38" alt="Bootstrap" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.io/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="38" alt="Jupyter" />
 </div>
 
-###
+---
 
-<br clear="both">
+### GitHub Activity
 
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Hasa001/Hasa001/output/snake.svg" alt="Snake animation" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Hasa001&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&hide_rank=true" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Hasa001&layout=compact&card_width=320&langs_count=5&theme=github_dark&hide_border=true" height="175" alt="Top Languages" />
 </div>
 
-###
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Hasa001/Hasa001/output/snake.svg" alt="Contribution snake animation" />
+</div>
